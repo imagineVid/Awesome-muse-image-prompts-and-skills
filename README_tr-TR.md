@@ -374,7 +374,7 @@ Make an image of the referenced cat and dog as best friends having a picnic on a
 |--------|-------|
 | Toplam prompt | **13** |
 | Öne çıkan | **3** |
-| Son güncelleme | **10 Aralık 2026 Perşembe 19:09:55 UTC** |
+| Son güncelleme | **11 Aralık 2026 Cuma 09:57:19 UTC** |
 
 </div>
 
@@ -982,6 +982,6 @@ Tüm kurallar için [CONTRIBUTING.md](docs/CONTRIBUTING.md) dosyasına bakın.
 **[Prompt gönder](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Depoya Star ver](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills)**
 
-<sub>Bu README otomatik oluşturuldu. Son güncelleme: 2026-12-10T19:09:55.209Z</sub>
+<sub>Bu README otomatik oluşturuldu. Son güncelleme: 2026-12-11T09:57:19.657Z</sub>
 
 </div>
