@@ -374,7 +374,7 @@ Make an image of the referenced cat and dog as best friends having a picnic on a
 |--------|-------|
 | إجمالي التعليمات | **13** |
 | مميز | **3** |
-| آخر تحديث | **الثلاثاء، ١٥ ديسمبر ٢٠٢٦ في ٦:٠٠:٢٨ م UTC** |
+| آخر تحديث | **الأربعاء، ١٦ ديسمبر ٢٠٢٦ في ٩:٠٤:٣٩ ص UTC** |
 
 </div>
 
@@ -982,6 +982,6 @@ Create an ultra-photorealistic documentary street photograph of a person standin
 **[إرسال تعليمة](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ضع نجمة للمستودع](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills)**
 
-<sub>تم توليد README هذا تلقائيا. آخر تحديث: 2026-12-15T18:00:28.694Z</sub>
+<sub>تم توليد README هذا تلقائيا. آخر تحديث: 2026-12-16T09:04:39.213Z</sub>
 
 </div>
