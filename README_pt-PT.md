@@ -374,7 +374,7 @@ Make an image of the referenced cat and dog as best friends having a picnic on a
 |--------|-------|
 | Total de prompts | **13** |
 | Destaque | **3** |
-| Última atualização | **quinta-feira, 17 de dezembro de 2026 às 20:14:19 UTC** |
+| Última atualização | **sexta-feira, 18 de dezembro de 2026 às 03:43:05 UTC** |
 
 </div>
 
@@ -982,6 +982,6 @@ Disponibilizado sob a licença [CC BY 4.0](https://creativecommons.org/licenses/
 **[Enviar prompt](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Adicionar uma Star ao repositório](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills)**
 
-<sub>README gerado automaticamente. Última atualização: 2026-12-17T20:14:19.427Z</sub>
+<sub>README gerado automaticamente. Última atualização: 2026-12-18T03:43:05.335Z</sub>
 
 </div>
