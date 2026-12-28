@@ -374,7 +374,7 @@ Make an image of the referenced cat and dog as best friends having a picnic on a
 |--------|-------|
 | Всего промптов | **13** |
 | Избранное | **3** |
-| Обновлено | **понедельник, 28 декабря 2026 г. в 04:27:39 UTC** |
+| Обновлено | **понедельник, 28 декабря 2026 г. в 18:27:12 UTC** |
 
 </div>
 
@@ -982,6 +982,6 @@ Create an ultra-photorealistic documentary street photograph of a person standin
 **[Отправить промпт](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Поставить Star](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills)**
 
-<sub>Этот README создан автоматически. Последнее обновление: 2026-12-28T04:27:39.849Z</sub>
+<sub>Этот README создан автоматически. Последнее обновление: 2026-12-28T18:27:12.567Z</sub>
 
 </div>
