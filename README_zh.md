@@ -374,7 +374,7 @@ Make an image of the referenced cat and dog as best friends having a picnic on a
 |--------|-------|
 | 提示词总数 | **13** |
 | 精选 | **3** |
-| 最后更新 | **2027年1月1日星期五 UTC 21:56:04** |
+| 最后更新 | **2027年1月2日星期六 UTC 04:37:39** |
 
 </div>
 
@@ -982,6 +982,6 @@ Create an ultra-photorealistic documentary street photograph of a person standin
 **[提交提示词](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[为仓库点 Star](https://github.com/imagineVid/Awesome-muse-image-prompts-and-skills)**
 
-<sub>本 README 自动生成。最后更新： 2027-01-01T21:56:04.762Z</sub>
+<sub>本 README 自动生成。最后更新： 2027-01-02T04:37:39.935Z</sub>
 
 </div>
